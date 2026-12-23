@@ -1,0 +1,8 @@
+{
+  "maestro_agentes.py": "5fc9f01bdc40ac3890c0a105b9c6528668fcfa7a18fd3a89f80be510ef96334a",
+  "maestro_planejamento.py": "d2af89ecbb69c9c6ecbaae97c8baf59bd619da310767257f0673a9a119dbb391",
+  "maestro_verificador_seguranca.py": "5db9501d65288f831d2bf76f72d7b57a341829d3b6767a36711d2b5742131521",
+  "maestro_especialistas_rag.py": "5774e83ffa87afb8ede17a732a3fa27c5e89e76b11429cc224e332f724295837",
+  "maestro_programador_analista.py": "5e39d792e42cea4fa320b1b9a50c627c915151d85c3c4320fe5befd96fc224ca",
+  "maestro_professor_redator.py": "a7e5753aeba12674c1be40c1ef428eb7ffcaaa5ce880272becf403fed8d3ff11"
+}

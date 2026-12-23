@@ -1,0 +1,1 @@
+Procedimento de conferência de registros: primeiro identifique os campos obrigatórios, depois compare cada registro com a lista de campos. Registre quais campos faltam e não invente valores. Exemplo: se o registro contém nome mas não data, informe que a data está ausente. Este método não verifica a veracidade dos campos existentes.

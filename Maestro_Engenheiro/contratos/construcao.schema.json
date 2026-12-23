@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Entrega candidata de construção",
+  "type": "object",
+  "required": [
+    "artefatos",
+    "alteracoes",
+    "dependencias",
+    "comandos_propostos",
+    "testes_locais",
+    "riscos",
+    "status"
+  ],
+  "properties": {
+    "artefatos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "caminho_relativo",
+          "conteudo",
+          "tipo"
+        ],
+        "properties": {
+          "caminho_relativo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "conteudo": {
+            "type": "string",
+            "maxLength": 100000
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "Campo preenchido e conferido pelo Python."
+          },
+          "tipo": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "alteracoes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dependencias": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "comandos_propostos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "testes_locais": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "riscos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "candidato",
+        "incompleto",
+        "bloqueado"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

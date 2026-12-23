@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "produto": "Maestro Engenheiro",
+  "estado": "propostas_aguardando_aprovacao_humana",
+  "politica": "Skills declarativas; não contêm código executável. Só entram em uso permanente após auditoria independente, testes e aprovação humana.",
+  "agentes": {
+    "engenheiro_sistemas": {
+      "arquivo": "agentes/sistemas.md",
+      "sha256": "6f15ace4a461c7f2c0f50c858378463f444bf22a72fbc0be2ac2b20e1bf60b4e"
+    },
+    "engenheiro_construcao": {
+      "arquivo": "agentes/construcao.md",
+      "sha256": "f97da52ac13bb132cc2bd8ac68204244f39f13bf8eb763d3d5a454e7b29a2d8f"
+    },
+    "engenheiro_validacao": {
+      "arquivo": "agentes/validacao.md",
+      "sha256": "ee772931475c2d5484214870b729f4e111b1203159b3d2fcd5614883054ef355"
+    }
+  },
+  "skills": [
+    {
+      "id": "levantamento_requisitos",
+      "nome": "Levantamento de requisitos",
+      "agente": "engenheiro_sistemas",
+      "versao": "1.0.0",
+      "arquivo": "skills/propostas/levantamento_requisitos.md",
+      "sha256": "f7201d9a65583a0d213d7bee6fdb47dfb14a60844c60098dfe34ea963cc26d40",
+      "estado": "proposta",
+      "entrada_esperada": "descrita na tarefa do agente",
+      "saida_esperada": "resultado estruturado com evidências e limitações",
+      "casos_teste": [
+        "Pedido: aplicativo local para organizar tarefas. Esperado: requisitos funcionais e não funcionais separados; lacunas identificadas."
+      ],
+      "restricoes": [
+        "Não autoriza edição, instalação ou execução."
+      ],
+      "autor": "Maestro Engenheiro — pacote inicial",
+      "auditor": null,
+      "aprovacao_humana": false
+    },
+    {
+      "id": "arquitetura_modular",
+      "nome": "Arquitetura modular",
+      "agente": "engenheiro_sistemas",
+      "versao": "1.0.0",
+      "arquivo": "skills/propostas/arquitetura_modular.md",
+      "sha256": "c888e4dc12f492270b1ac046064b475bfe9ff7a070d767a2b9401cb372113eef",
+      "estado": "proposta",
+      "entrada_esperada": "descrita na tarefa do agente",
+      "saida_esperada": "resultado estruturado com evidências e limitações",
+      "casos_teste": [
+        "Pedido: adicionar exportação PDF a app existente. Esperado: identificar camada de exportação e interface existente, sem reescrever o app."
+      ],
+      "restricoes": [
+        "Não afirmar que arquitetura foi implementada ou testada."
+      ],
+      "autor": "Maestro Engenheiro — pacote inicial",
+      "auditor": null,
+      "aprovacao_humana": false
+    },
+    {
+      "id": "plano_entrega",
+      "nome": "Plano de entrega multiplataforma",
+      "agente": "engenheiro_sistemas",
+      "versao": "1.0.0",
+      "arquivo": "skills/propostas/plano_entrega.md",
+      "sha256": "768ef49db97902e58e3e0d571b23447b7d6d8704612df33d838ea36d79df2d31",
+      "estado": "proposta",
+      "entrada_esperada": "descrita na tarefa do agente",
+      "saida_esperada": "resultado estruturado com evidências e limitações",
+      "casos_teste": [
+        "Projeto Linux: esperado incluir build, teste de instalação, teste de inicialização e rollback."
+      ],
+      "restricoes": [
+        "Não prometer formato que dependa de ferramentas indisponíveis."
+      ],
+      "autor": "Maestro Engenheiro — pacote inicial",
+      "auditor": null,
+      "aprovacao_humana": false
+    },
+    {
+      "id": "implementacao_incremental",
+      "nome": "Implementação incremental",
+      "agente": "engenheiro_construcao",
+      "versao": "1.0.0",
+      "arquivo": "skills/propostas/implementacao_incremental.md",
+      "sha256": "dda97f99de2aa0e652ea71ccb4f5e3dff4ab7df9913b475ab89ee48482ef1add",
+      "estado": "proposta",
+      "entrada_esperada": "descrita na tarefa do agente",
+      "saida_esperada": "resultado estruturado com evidências e limitações",
+      "casos_teste": [
+        "Plano altera um módulo: esperado diff limitado ao módulo e testes correspondentes."
+      ],
+      "restricoes": [
+        "Não editar fora do escopo, não executar código gerado nem comandos destrutivos."
+      ],
+      "autor": "Maestro Engenheiro — pacote inicial",
+      "auditor": null,
+      "aprovacao_humana": false
+    },
+    {
+      "id": "depuracao_controlada",
+      "nome": "Depuração controlada",
+      "agente": "engenheiro_construcao",
+      "versao": "1.0.0",
+      "arquivo": "skills/propostas/depuracao_controlada.md",
+      "sha256": "947c8d348dbc6bbaa400c25f544f3f5a52293e7929beba1c5928790fa0ab4733",
+      "estado": "proposta",
+      "entrada_esperada": "descrita na tarefa do agente",
+      "saida_esperada": "resultado estruturado com evidências e limitações",
+      "casos_teste": [
+        "Falha reproduzível num teste: esperado teste mínimo, causa sustentada por evidência e correção isolada."
+      ],
+      "restricoes": [
+        "Não usar bancos pessoais ou dados reais sem autorização explícita."
+      ],
+      "autor": "Maestro Engenheiro — pacote inicial",
+      "auditor": null,
+      "aprovacao_humana": false
+    },
+    {
+      "id": "empacotamento_multiplataforma",
+      "nome": "Empacotamento multiplataforma",
+      "agente": "engenheiro_construcao",
+      "versao": "1.0.0",
+      "arquivo": "skills/propostas/empacotamento_multiplataforma.md",
+      "sha256": "5a040a32fc7a48f9471802b6ef0e9b035b37383036735f0ec91f6f282135721c",
+      "estado": "proposta",
+      "entrada_esperada": "descrita na tarefa do agente",
+      "saida_esperada": "resultado estruturado com evidências e limitações",
+      "casos_teste": [
+        "Projeto Linux: esperado artefato e plano de teste de instalação/remoção em ambiente isolado."
+      ],
+      "restricoes": [
+        "Não instalar ferramentas, alterar o sistema ou declarar artefato pronto sem validação."
+      ],
+      "autor": "Maestro Engenheiro — pacote inicial",
+      "auditor": null,
+      "aprovacao_humana": false
+    },
+    {
+      "id": "matriz_testes",
+      "nome": "Matriz de testes",
+      "agente": "engenheiro_validacao",
+      "versao": "1.0.0",
+      "arquivo": "skills/propostas/matriz_testes.md",
+      "sha256": "9a05b041bbbe9f4fd4539793f653cb45da812d2aa92789c11b9c2d990aa77d05",
+      "estado": "proposta",
+      "entrada_esperada": "descrita na tarefa do agente",
+      "saida_esperada": "resultado estruturado com evidências e limitações",
+      "casos_teste": [
+        "Requisito de exportação: esperado teste de conteúdo, nome, formato e erro de permissão."
+      ],
+      "restricoes": [
+        "Não confundir teste simulado com teste real."
+      ],
+      "autor": "Maestro Engenheiro — pacote inicial",
+      "auditor": null,
+      "aprovacao_humana": false
+    },
+    {
+      "id": "auditoria_seguranca",
+      "nome": "Auditoria de segurança",
+      "agente": "engenheiro_validacao",
+      "versao": "1.0.0",
+      "arquivo": "skills/propostas/auditoria_seguranca.md",
+      "sha256": "1cb08c501fae2b687b398e4298a5653e99be8cc8453ab8ef094714c462ed893d",
+      "estado": "proposta",
+      "entrada_esperada": "descrita na tarefa do agente",
+      "saida_esperada": "resultado estruturado com evidências e limitações",
+      "casos_teste": [
+        "Entrada com ../: esperado rejeição e teste de regressão."
+      ],
+      "restricoes": [
+        "Não executar payload malicioso nem acessar dados pessoais."
+      ],
+      "autor": "Maestro Engenheiro — pacote inicial",
+      "auditor": null,
+      "aprovacao_humana": false
+    },
+    {
+      "id": "validacao_artefato",
+      "nome": "Validação de artefato e instalador",
+      "agente": "engenheiro_validacao",
+      "versao": "1.0.0",
+      "arquivo": "skills/propostas/validacao_artefato.md",
+      "sha256": "62970b3e3af05fabd903313dc87b151db0528ec760692af78e9dffe508bf18e3",
+      "estado": "proposta",
+      "entrada_esperada": "descrita na tarefa do agente",
+      "saida_esperada": "resultado estruturado com evidências e limitações",
+      "casos_teste": [
+        "AppImage disponível: esperado verificar permissão de execução e inicialização em ambiente de teste."
+      ],
+      "restricoes": [
+        "Não aprovar artefato apenas por compilação bem-sucedida."
+      ],
+      "autor": "Maestro Engenheiro — pacote inicial",
+      "auditor": null,
+      "aprovacao_humana": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Plano de engenharia",
+  "type": "object",
+  "required": ["requisitos", "arquitetura", "arquivos_afetados", "criterios_aceite", "riscos", "reversao", "alvos_entrega", "perguntas_pendentes"],
+  "properties": {
+    "requisitos": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "arquitetura": {"type": "string", "minLength": 1},
+    "arquivos_afetados": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "criterios_aceite": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "riscos": {"type": "array", "items": {"type": "string"}},
+    "reversao": {"type": "string", "minLength": 1},
+    "alvos_entrega": {"type": "array", "minItems": 1, "items": {"enum": ["linux_portatil", "appimage", "deb", "windows_exe", "windows_instalador", "windows_portatil"]}},
+    "perguntas_pendentes": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

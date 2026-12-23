@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Laudo independente",
+  "type": "object",
+  "required": [
+    "resultado",
+    "itens_checklist",
+    "problemas",
+    "testes_passaram",
+    "evidencias",
+    "devolver_para",
+    "limitacoes"
+  ],
+  "properties": {
+    "resultado": {
+      "enum": [
+        "aprovado",
+        "reprovado"
+      ]
+    },
+    "itens_checklist": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "criterio",
+          "ok"
+        ],
+        "properties": {
+          "criterio": {
+            "type": "string"
+          },
+          "ok": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "problemas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "criterio",
+          "descricao"
+        ],
+        "properties": {
+          "criterio": {
+            "type": "string",
+            "minLength": 1
+          },
+          "descricao": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "testes_passaram": {
+      "type": "boolean"
+    },
+    "evidencias": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "devolver_para": {
+      "enum": [
+        "construcao",
+        "humano",
+        "nenhum"
+      ]
+    },
+    "limitacoes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}
